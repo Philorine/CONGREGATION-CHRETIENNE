@@ -1,0 +1,26 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.t("QqJ8Gd");
+var xLc;
+_.yLc=function(a,b,c=!1,d,e){d=d||a.oa;if(!_.wLc(a,d))return!1;let f,g;try{g=c?_.gw(a.Ca,d):null;f=d.createElement("textarea");f.value=b;f.setAttribute("readonly","");_.pm(f,"height",0);d.body.appendChild(f);if(a.Da)f.select();else{const h=d.createRange();h.selectNodeContents(f);a.Aa.getSelection().removeAllRanges();a.Aa.getSelection().addRange(h);f.setSelectionRange(0,b.length)}d.addEventListener("copy",h=>{h.clipboardData.setData("text/plain",b);e&&h.clipboardData.setData(e,b);h.preventDefault()},{once:!0,
+capture:!0});return xLc(a,d)}finally{f&&_.cm(f),g&&_.fw(g)}};xLc=function(a,b){b=b||a.oa;try{return _.wLc(a,b)?b.execCommand("copy"):!1}catch(c){return!1}};_.wLc=function(a,b){b=b||a.oa;b=b.queryCommandSupported("copy");!b&&a.Ba&&(a.Ba=!0);return b};
+_.Jz=class extends _.$n{static Ra(){return{service:{focus:_.qw,window:_.co}}}constructor(a){super();this.Yl=null;this.oa=a.service.window.getDocument();this.Aa=a.service.window.get();this.Ca=a.service.focus;this.Da=!_.ra()&&!_.Ad.xMa();this.Ba=!1}copy(a,b=!1,c,d){c=c||this.oa;return a?_.yLc(this,a,b,c,d):xLc(this,c)}};_.He(_.Iz,_.Jz);
+_.u();
+}catch(e){_._DumpException(e)}
+try{
+_.U6c=_.x("CHCSlb",[]);_.Fc(_.U6c);
+}catch(e){_._DumpException(e)}
+try{
+_.Q6c=_.x("mzzZzc",[]);_.Fc(_.Q6c);
+}catch(e){_._DumpException(e)}
+try{
+_.k$c=_.x("fmklff",[_.Sg,_.Q6c,_.U6c]);
+}catch(e){_._DumpException(e)}
+try{
+_.t("TdC3Wc");
+_.$9e=class extends _.$n{static Ra(){return{service:{clipboard:_.Jz,window:_.l3e}}}constructor(a){super();this.Dv=a.service.clipboard;this.oa=a.service.window}copy(a,b=0){this.Dv.copy(a,!1,this.oa.getDocument())?(a=_.ma(),_.ja(a,"SamsungBrowser")||(_.ja(a,"Version/0.")||_.ja(a,"Version/1.")||_.ja(a,"Version/2.")||_.ja(a,"Version/3."))&&(_.ja(a,"SAMSUNG")||_.ja(a,"SM-")||_.ja(a,"SGH-"))||this.zj("Texte copi\u00e9 dans le presse-papiers",b)):this.zj("\u00c9chec de la copie du texte",b)}async zj(a,b){try{a:switch(b){case 0:var c=
+"yuChW";break a;case 1:c="yuChW YEw87d";break a;default:c=null}(b=c)&&_.y(await _.y(_.Y9e(this,"snackbar",_.k$c))).Bs({label:a,ND:!0,Wb:b})}finally{_.y()}}};_.He(_.X9e,_.$9e);
+_.u();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.

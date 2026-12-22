@@ -1,0 +1,13 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.V4q=_.x("BGAyzd",[_.hK]);
+}catch(e){_._DumpException(e)}
+try{
+_.t("BGAyzd");
+var W4q=function(a){if(a.length===0)return null;let b=a[0].Ef();var c=a[0].Ef()+a[0].getWidth();let d=a[0].Pg(),e=a[0].Pg()+a[0].getHeight();var f=[];for(const g of a)b=Math.min(b,g.Ef()),c=Math.max(c,g.Ef()+g.getWidth()),d=Math.min(d,g.Pg()),e=Math.max(e,g.Pg()+g.getHeight()),f.push(g.JD());a=e-d;c-=b;f.sort((g,h)=>g-h);f=f[Math.trunc(f.length/2)];return b<0||d<0||a<0||c<0?null:_.bHe(_.$Ge(_.aHe(_.YGe(_.ZGe(new _.zJ,b),d),a),c),f)},X4q=function(a,b){let c;return(c=a.BU)==null?void 0:c.yAa.oa[b]},
+Y4q=function(a,b){Array.isArray(b);a.Ba=b;return a};var Z4q=class extends _.Sr{static Ra(){return{model:{sO:_.jZe},soy:{dmc:_.o1q}}}constructor(a){super();this.dmc=a.soy.dmc;this.Cn=a.model.sO}Aa(a){function b(){if(d.length>0){const f=W4q(d);f&&c.push(f);d=[]}}if(a.data.fZc===this.Cn){var c=[],d=[],e=void 0;for(let f=a.data.Pob.start;f<=a.data.Pob.end;f++){const g=X4q(this.Cn,f);_.si(g,2)!==e&&(b(),e=_.si(g,2));d.push(g.getBoundingBox())}b();Y4q(this.dmc,c).render()}}oa(a){a.data.fZc===this.Cn&&Y4q(this.dmc,[]).render()}};
+Z4q.prototype.$wa$hIYeZc=function(){return this.oa};Z4q.prototype.$wa$wPyMWe=function(){return this.Aa};_.Xr(_.V4q,Z4q);
+_.u();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.
